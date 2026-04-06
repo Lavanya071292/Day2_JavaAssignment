@@ -3,16 +3,18 @@
 package test;
 
 public class StrData {
+	String Name;
+	String Name1;
+	public static void main(String[] args) {
 	
-public static void main(String[] args) {
-		String Str1 = "Hi";
-		String Str2 = "Jeshvik";
-		String Join= Str1+" "+Str2;
-        System.out.println("Output: "+Join);
-	}
+		StrData demo = new StrData();
+		demo.Name="Hi";
+		demo.Name1=" Jeshvik";
+		System.out.print(demo.Name);
+		System.out.print( demo.Name1);
+		}
 
 }
-
 2. Access 2 static variables and perform multiplication operation
 
 package test;
