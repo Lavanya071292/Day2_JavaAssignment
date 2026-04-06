@@ -1,0 +1,32 @@
+1. Join 2 Strings, store it in a variable and then display the result
+
+package test;
+
+public class StrData {
+	
+public static void main(String[] args) {
+		String Str1 = "Hi";
+		String Str2 = "Jeshvik";
+		String Join= Str1+" "+Str2;
+        System.out.println("Output: "+Join);
+	}
+
+}
+
+2. Access 2 static variables and perform multiplication operation
+
+package test;
+
+public class StaticMul {
+
+			public static void Multiplication(int a, int b) {
+			int c = a * b;
+			System.out.println("Product is: " +c);
+		}
+
+		public static void main(String[] args) {
+			StaticMul.Multiplication(480,10);
+
+	}
+
+}
